@@ -1,0 +1,12 @@
+John Doe
+Software Engineer
+
+Skills:
+- Python
+- JavaScript
+- SQL
+- Team leadership
+
+Experience:
+- Senior Software Engineer at Tech Corp (2020-Present)
+- Software Engineer at Innovate LLC (2018-2020)

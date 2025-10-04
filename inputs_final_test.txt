@@ -1,0 +1,9 @@
+1
+data/resume.txt
+python,sql
+2
+Jane Doe
+Data Scientist
+3
+vacation
+4
