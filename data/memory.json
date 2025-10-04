@@ -1,0 +1,49 @@
+[
+    {
+        "timestamp": "2025-10-04T13:24:54.932807",
+        "agent": "TalentScout",
+        "inputs": {
+            "resume_path": "data/resume.txt",
+            "keywords": [
+                "python",
+                "sql"
+            ]
+        },
+        "result": [
+            "python",
+            "sql"
+        ]
+    },
+    {
+        "timestamp": "2025-10-04T13:25:41.354641",
+        "agent": "TalentScout",
+        "inputs": {
+            "resume_path": "data/resume.txt",
+            "keywords": [
+                "python",
+                "sql"
+            ]
+        },
+        "result": [
+            "python",
+            "sql"
+        ]
+    },
+    {
+        "timestamp": "2025-10-04T13:25:41.354997",
+        "agent": "Onboarder",
+        "inputs": {
+            "employee_name": "Jane Doe",
+            "position": "Data Scientist"
+        },
+        "result": "\nOnboarding Plan for: Jane Doe\nPosition: Data Scientist\n\n---\n\n**Week 1: Introduction and Setup**\n- Welcome breakfast with the team.\n- HR orientation and paperwork.\n- IT setup: computer, accounts, and software.\n- Introduction to company culture and values.\n- Meet with manager to discuss role and expectations.\n\n**Week 2: Training and Initial Tasks**\n- Begin role-specific training.\n- Shadow a team member.\n- Complete first small-scale task.\n- Weekly check-in with manager.\n\n**Week 3: Integration and Collaboration**\n- Collaborate with team members on a project.\n- Attend departmental meetings.\n- Set initial performance goals with manager.\n\n**Week 4: Review and Planning**\n- Review of first month's progress.\n- Plan for the next 60 days.\n- Q&A session with manager.\n"
+    },
+    {
+        "timestamp": "2025-10-04T13:25:41.355683",
+        "agent": "PolicyBot",
+        "inputs": {
+            "question": "vacation"
+        },
+        "result": "**2. Vacation Policy**\n- Full-time employees are entitled to 20 paid vacation days per year.\n- Vacation requests must be submitted at least two weeks in advance.\n- Unused vacation days do not roll over to the next year."
+    }
+]
